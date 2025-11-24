@@ -149,7 +149,7 @@ def main() -> None:
         return
 
     # Step 1: Transcribe audio to text
-    transcribe_audio(audio_path)
+    transcript_path=transcribe_audio(audio_path)
 
     # Step 2: Ask user what they want the LLM to do
     print("\nExample prompts:")
