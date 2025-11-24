@@ -149,8 +149,7 @@ def main() -> None:
         return
 
     # Step 1: Transcribe audio to text
-    transcript_path = Path("class_recording_snippet_transcript.txt").expanduser()
-    #transcribe_audio(audio_path)
+    transcribe_audio(audio_path)
 
     # Step 2: Ask user what they want the LLM to do
     print("\nExample prompts:")
